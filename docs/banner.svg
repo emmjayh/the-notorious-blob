@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-labelledby="t d">
+  <title id="t">The Notorious B.L.O.B.</title>
+  <desc id="d">Desktop LavaLamp for Windows. Warm orange and magenta wax rises inside a glass lamp.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0e1429"/><stop offset=".7" stop-color="#221632"/><stop offset="1" stop-color="#321b3a"/></linearGradient>
+    <radialGradient id="halo"><stop stop-color="#a42c77" stop-opacity=".55"/><stop offset="1" stop-color="#a42c77" stop-opacity="0"/></radialGradient>
+    <linearGradient id="fluid" x2=".28" y2="1"><stop stop-color="#221633"/><stop offset="1" stop-color="#583052"/></linearGradient>
+    <linearGradient id="glass"><stop stop-color="#e2b3ff" stop-opacity=".35"/><stop offset=".35" stop-color="#ffcfec" stop-opacity="0"/><stop offset=".83" stop-color="#ffd7a2" stop-opacity=".02"/><stop offset="1" stop-color="#ffd7a2" stop-opacity=".38"/></linearGradient>
+    <linearGradient id="metal"><stop stop-color="#633a6c"/><stop offset=".28" stop-color="#a07baf"/><stop offset=".52" stop-color="#393650"/><stop offset="1" stop-color="#242032"/></linearGradient>
+    <radialGradient id="wax" cx=".36" cy=".29" r=".82"><stop stop-color="#ffe09a"/><stop offset=".33" stop-color="#ff9b6a"/><stop offset=".66" stop-color="#ec397e"/><stop offset="1" stop-color="#a81e71"/></radialGradient>
+    <clipPath id="vessel"><path d="M887 83h112l41 206H846z"/></clipPath>
+  </defs>
+  <rect width="1200" height="380" rx="30" fill="url(#bg)"/>
+  <rect x="1" y="1" width="1198" height="378" rx="29" fill="none" stroke="#bf79ac" opacity=".3"/>
+  <ellipse cx="948" cy="214" rx="244" ry="175" fill="url(#halo)"/>
+  <path d="M70 104h41" stroke="#fc9981" stroke-width="3" stroke-linecap="round"/>
+  <text x="127" y="109" fill="#f7a4a9" font-family="system-ui,sans-serif" font-size="18" font-weight="700" letter-spacing="4">WINDOWS LIVE WALLPAPER</text>
+  <text x="65" y="184" fill="#fff4f4" font-family="system-ui,sans-serif" font-size="70" font-weight="800" letter-spacing="-3">The Notorious</text>
+  <text x="64" y="263" fill="#ffad8c" font-family="system-ui,sans-serif" font-size="92" font-weight="800" letter-spacing="0">B.L.O.B.</text>
+  <text x="70" y="319" fill="#e0cedf" font-family="system-ui,sans-serif" font-size="27" letter-spacing=".4">Desktop LavaLamp</text>
+  <ellipse cx="943" cy="339" rx="124" ry="14" fill="#140e21" opacity=".65"/>
+  <path d="M887 83h112l41 206H846z" fill="url(#fluid)" stroke="#c885ab" stroke-width="2"/>
+  <g clip-path="url(#vessel)">
+    <path d="M848 289v-16c26-11 49 8 69-10 13-12 8-21 13-35 4-14 20-24 34-19 13 4 18 16 14 28-5 12-24 21-18 33 5 10 32 12 82 3v16z" fill="url(#wax)"/>
+    <path d="M893 149c-4-21 14-42 34-36 21 6 26 26 12 44-13 17-43 15-46-8z" fill="url(#wax)"/>
+    <path d="M967 171c-6-14 4-29 17-31 16-2 31 18 20 32-10 14-31 13-37-1z" fill="url(#wax)"/>
+    <ellipse cx="904" cy="213" rx="10" ry="14" fill="url(#wax)"/>
+    <path d="M887 83h112l41 206H846z" fill="url(#glass)"/>
+    <path d="M895 92l-34 183m34-183l-34 183" stroke="#ffdde9" stroke-opacity=".48" stroke-width="2"/>
+    <path d="M990 93l37 175" stroke="#ffb5d9" stroke-opacity=".48" stroke-width="2"/>
+  </g>
+  <path d="M882 65q61-13 122 0l-5 19H887z" fill="url(#metal)" stroke="#b884a8" stroke-width="2"/>
+  <path d="M847 287h194l-29 41H875z" fill="url(#metal)" stroke="#8e6387" stroke-width="2"/>
+  <path d="M871 327h146v8H871z" fill="#3c2e4a"/>
+</svg>
